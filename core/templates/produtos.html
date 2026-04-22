@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>👗 Produtos</h1>
+
+<p>Aqui ficará a lista de roupas</p>
+
+<a href="/home/">Voltar</a>
+
+<p>Lista de roupas da loja</p>
+
+<div style="display:flex; gap:20px; flex-wrap:wrap;">
+
+    <div style="background:white; padding:10px; width:200px;">
+        <h3>Vestido</h3>
+        <p>R$ 99,90</p>
+    </div>
+
+    <div style="background:white; padding:10px; width:200px;">
+        <h3>Camiseta</h3>
+        <p>R$ 49,90</p>
+    </div>
+
+</div>
+
+{% endblock %}
